@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peerless2017 — App Developer</title>
+<meta name="description" content="Peerless2017 is the app developer behind Peerless Jiu Jitsu and other mobile apps, based in Southern California.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23111'/><text x='32' y='44' font-family='Arial' font-weight='700' font-size='36' text-anchor='middle' fill='%23d62828'>P</text></svg>">
+<style>
+  :root { --ink:#111; --muted:#5b5b5b; --line:#e6e6e6; --red:#d62828; --bg:#fafafa; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  a { color:var(--red); }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { padding:28px 0; border-bottom:1px solid var(--line); background:#fff; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:20px; letter-spacing:.2px; text-decoration:none; color:var(--ink); }
+  .mark { width:38px; height:38px; border-radius:9px; background:var(--ink); color:var(--red); display:grid; place-items:center; font-weight:800; font-size:22px; }
+  nav a { color:var(--ink); text-decoration:none; margin-left:20px; font-size:15px; }
+  nav a:hover { color:var(--red); }
+  .hero { padding:72px 0 56px; }
+  .eyebrow { text-transform:uppercase; letter-spacing:2px; font-size:12px; font-weight:700; color:var(--red); margin:0 0 12px; }
+  h1 { font-size:44px; line-height:1.1; margin:0 0 16px; }
+  .lede { font-size:19px; color:var(--muted); max-width:620px; margin:0; }
+  section { padding:48px 0; border-top:1px solid var(--line); }
+  h2 { font-size:26px; margin:0 0 24px; }
+  .app { display:grid; grid-template-columns:96px 1fr; gap:24px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:28px; }
+  .icon { width:96px; height:96px; border-radius:22px; background:var(--ink); color:#fff; display:grid; place-items:center; font-weight:800; font-size:15px; letter-spacing:1px; text-align:center; line-height:1.15; }
+  .icon span { color:var(--red); display:block; font-size:30px; }
+  .app h3 { margin:0 0 2px; font-size:22px; }
+  .sub { margin:0 0 14px; color:var(--muted); }
+  .badge { display:inline-block; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; background:#fde8e8; color:var(--red); margin-bottom:14px; }
+  .app ul { margin:0 0 16px; padding-left:20px; }
+  .app li { margin-bottom:4px; }
+  .links a { margin-right:18px; font-weight:600; }
+  .contact p { margin:0 0 8px; }
+  footer { padding:28px 0 40px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  @media (max-width:600px) {
+    h1 { font-size:34px; }
+    .app { grid-template-columns:1fr; }
+    nav { display:none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark">P</span>Peerless2017</a>
+    <nav><a href="#apps">Apps</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <p class="eyebrow">App Developer</p>
+    <h1>Simple apps that do one job well.</h1>
+    <p class="lede">Peerless2017 is an independent app developer in Southern California, run by Stephen Martinez. We build focused mobile apps for real communities, starting with our own jiu jitsu academy.</p>
+  </div>
+
+  <section id="apps">
+    <div class="wrap">
+      <h2>Our apps</h2>
+      <article class="app">
+        <div class="icon" aria-hidden="true"><span>P</span>PEERLESS</div>
+        <div>
+          <h3>Peerless Jiu Jitsu</h3>
+          <p class="sub">Check in, train, earn badges</p>
+          <span class="badge">Coming soon to iPhone and Android</span>
+          <p>The official app for members of Peerless Jiu Jitsu Academy in Corona, California. Your academy in your pocket.</p>
+          <ul>
+            <li><strong>Check in in seconds:</strong> scan the code at the front desk and your attendance is saved.</li>
+            <li><strong>See the schedule:</strong> every Gi and No-Gi class for the week, with closures marked.</li>
+            <li><strong>Earn badges:</strong> 30+ badges for real milestones, from your first class to belt promotions.</li>
+            <li><strong>Track your training:</strong> classes this week, this month and all time, plus your longest streak.</li>
+            <li><strong>Events and videos:</strong> seminars and promotion nights with one-tap RSVP, plus technique videos.</li>
+          </ul>
+          <p class="sub">A Peerless Jiu Jitsu Academy membership is required to sign in.</p>
+          <div class="links">
+            <a href="https://peerlessjiujitsu.com">Academy website</a>
+            <a href="https://peerlessjiujitsu.com/app-privacy.html">Privacy policy</a>
+            <a href="mailto:info@peerlessjiujitsu.com?subject=Peerless%20Jiu%20Jitsu%20app%20support">Support</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>For app support, privacy questions or business inquiries, email us and we'll get back to you.</p>
+      <p><strong>Email:</strong> <a href="mailto:info@peerlessjiujitsu.com">info@peerlessjiujitsu.com</a></p>
+      <p><strong>Developer:</strong> Peerless2017 (Peerless), Southern California, USA</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Peerless. All rights reserved.</div>
+</footer>
+</body>
+</html>
